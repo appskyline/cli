@@ -139,7 +139,7 @@ describe('public CLI entry contract', () => {
     ])
     expect(packageJson.devDependencies.vitest).toBe('catalog:')
     expect(packageJson.files).toEqual(['bin', 'dist', 'skills'])
-    expect(packageJson.bin).toEqual({ appskyline: './bin/appskyline.js' })
+    expect(packageJson.bin).toEqual({ appskyline: 'bin/appskyline.js' })
   })
 
   it('provides a readable terminal inspector for nested API documents', () => {

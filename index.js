@@ -11,6 +11,7 @@ import skillsCommand from '@monorepool/agentfirst/skillsCommand.js'
 import { program } from 'commander'
 
 import appsCommand from './appsCommand.js'
+import brand from './brand.js'
 import getApiUrl from './getApiUrl.js'
 import googlePlayCommand from './googlePlayCommand.js'
 import invitesCommand from './invitesCommand.js'
@@ -55,6 +56,7 @@ program
   .addCommand(signupCommand())
   .addCommand(
     loginCommand({
+      ...brand,
       binaryName: BINARY_NAME,
       appUrl: APP_URL,
       // `--device` and the code `--browser` prints let the login be approved
